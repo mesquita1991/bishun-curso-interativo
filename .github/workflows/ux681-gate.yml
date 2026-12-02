@@ -35,8 +35,11 @@ jobs:
       - name: Validar o preview Unified em mobile, desktop e offline
         if: ${{ hashFiles('tests/unified-browser-smoke.mjs') != '' }}
         run: node tests/unified-browser-smoke.mjs
+      - name: Auditoria automatizada WCAG
+        if: ${{ hashFiles('tests/unified-axe.mjs') != '' }}
+        run: node tests/unified-axe.mjs
       - name: Arquivar preview isolado (sem deploy)
-        if: ${{ hashFiles('unified/index.html') != '' }}
+        if: ${{ always() && hashFiles('unified/index.html') != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: bishun-unified-preview
