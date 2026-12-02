@@ -8,7 +8,7 @@ const beginner=JSON.parse(await fs.readFile('atlas/iniciantes.json','utf8'));
 const sources={mmh:'https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/',hsk:'https://raw.githubusercontent.com/ivankra/hsk30/4ff9e3915ce87baaecd7ebe263085573a4ea3192/hsk30-chars.csv',frequency:'https://raw.githubusercontent.com/thyrlian/namedict/master/data/Modern%20Chinese%20Character%20Frequency%20List'};
 const hashes={};
 async function read(url,required=true){for(let i=0;i<3;i++){try{const r=await fetch(url,{signal:AbortSignal.timeout(45000),headers:{'User-Agent':'BishunAtlas/2.0 (github.com/mesquita1991/bishun-curso-interativo)'}});if(!r.ok)throw Error(r.status);const t=await r.text();hashes[url]=crypto.createHash('sha256').update(t).digest('hex');return t;}catch(e){if(i===2){if(required)throw e;console.warn(url,String(e));return '';}}}}
-const [dictionary,graphics,hsk,frequency,copying,lgpl]=await Promise.all([read(sources.mmh+'dictionary.txt'),read(sources.mmh+'graphics.txt'),read(sources.hsk,false),read(sources.frequency,false),read(sources.mmh+'COPYING'),read(sources.mmh+'LGPL')]);
+const [dictionary,graphics,hsk,frequency,copying,lgpl,arphic]=await Promise.all([read(sources.mmh+'dictionary.txt'),read(sources.mmh+'graphics.txt'),read(sources.hsk,false),read(sources.frequency,false),read(sources.mmh+'COPYING'),read(sources.mmh+'LGPL'),read(sources.mmh+'APL/english/ARPHICPL.TXT')]);
 const parse=t=>t.trim().split(/\r?\n/).filter(Boolean).map(JSON.parse);
 const levels={};for(const line of hsk.split(/\r?\n/).slice(1)){const [c,l]=line.split(',');if(c&&l)levels[c]=l;}
 const freq={};let corpus=0;for(const l of frequency.split(/\r?\n/)){const a=l.trim().split(/\s+/);if(/^\d+$/.test(a[0])&&a[1]&&/^\d+$/.test(a[2])){freq[a[1]]=[+a[0],+a[2]];corpus+=+a[2];}}
@@ -25,9 +25,9 @@ for(const b of batch){const page=pages[redirects[b.title]||b.title], info=page?.
 const assets=Object.values(history).flat();let cursor=0;await Promise.all(Array.from({length:4},async()=>{while(cursor<assets.length){const a=assets[cursor++];try{const svg=await read(a.url,false);if(!svg||!/<svg[\s>]/i.test(svg)||svg.length>400000)throw Error('SVG ausente');a.img='data:image/svg+xml;base64,'+Buffer.from(svg).toString('base64');}catch{a.img=null;}}}));
 for(const c of Object.keys(history))history[c]=history[c].filter(x=>x.img);
 const coverage={radicals:radicals.length,characters:records.length,strokeRadicals:radicals.filter(r=>strokes[r.c]).length,strokeForms:Object.keys(strokes).length,historyRadicals:radicals.filter(r=>history[r.c]?.length).length,historyImages:Object.values(history).flat().length,hsk:records.filter(r=>r.h).length,corpus};
-const data={radicals,beginner,records,strokes,history,coverage,sources,hashes,license:copying+'\n'+lgpl};
+const data={radicals,beginner,records,strokes,history,coverage,sources,hashes,license:copying+'\n'+lgpl+'\n'+arphic};
 const template=await fs.readFile('atlas/index.html','utf8');const json=JSON.stringify(data).replaceAll('<','\\u003c').replaceAll('\u2028','\\u2028').replaceAll('\u2029','\\u2029');
-await fs.writeFile(path.join(dest,'index.html'),template.replace('/*ATLAS_DATA*/null',json));
+await fs.writeFile(path.join(dest,'index.html'),template.replace('/*ATLAS_DATA*/null',()=>json));
 await fs.writeFile(path.join(dest,'manifest.json'),JSON.stringify({coverage,sources,hashes,missingHistorical:radicals.filter(r=>!history[r.c]?.length).map(r=>r.c)},null,2));
-await fs.writeFile(path.join(dest,'licenses.txt'),copying+'\n'+lgpl+'\nhttps://github.com/skishore/makemeahanzi\n');
+await fs.writeFile(path.join(dest,'licenses.txt'),copying+'\n'+lgpl+'\n'+arphic+'\nhttps://github.com/skishore/makemeahanzi\n');
 console.log('ATLAS AUDIT',JSON.stringify(coverage));
