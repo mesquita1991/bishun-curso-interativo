@@ -2,12 +2,10 @@ name: Bǐshùn — validação da auto-aula
 on:
   push:
     branches: [main, unified-v3]
-  pull_request:
-    branches: [main]
   workflow_dispatch:
 concurrency:
   group: bishun-single-page-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 permissions:
   contents: read
 jobs:
@@ -51,3 +49,22 @@ jobs:
           name: bishun-unified-preview
           path: dist
           retention-days: 7
+      - name: Preparar publicação a partir do build validado
+        if: ${{ success() && github.ref == 'refs/heads/main' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  publish:
+    if: ${{ github.ref == 'refs/heads/main' && success() }}
+    needs: verify
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
