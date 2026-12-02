@@ -25,7 +25,7 @@ jobs:
         run: npm run build
       - name: Instalar navegador de teste
         run: |
-          npm install --no-save playwright axe-core@4.10.3
+          npm install --no-save --ignore-scripts playwright axe-core@4.10.3 ts-fsrs@5.4.1
           npx playwright install --with-deps chromium
       - name: Testar os exercícios, progresso, rubricagem e telas reais
         run: |
@@ -35,7 +35,6 @@ jobs:
       - name: Validar candidato FSRS sem ativação
         if: ${{ hashFiles('unified/fsrs-candidate.mjs') != '' }}
         run: |
-          npm install --no-save --ignore-scripts ts-fsrs@5.4.1
           node tests/unified-fsrs.mjs
       - name: Validar o preview Unified em mobile, desktop e offline
         if: ${{ hashFiles('tests/unified-browser-smoke.mjs') != '' }}
