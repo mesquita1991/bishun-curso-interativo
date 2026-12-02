@@ -5,4 +5,4 @@ let c=first.card;for(let i=0;i<25;i++){const n=new Date(c.due),r=schedule(c,Rati
 const lapse=schedule(c,Rating.Again,new Date(c.due));assert(lapse.card.lapses>c.lapses);assert(new Date(lapse.card.due)>new Date(c.due));
 for(const grade of [Rating.Again,Rating.Hard,Rating.Good,Rating.Easy])assert(schedule(null,grade,t).card.reps===1);
 assert.throws(()=>schedule(null,0,t));
-console.log('FSRS candidate: deterministic schedule, serialization, 25 repetitions, lapse, four ratings passed; not activated.');
+console.log('FSRS candidate: deterministic schedule, serialization, 25 repetitions, lapse, four ratings passed; used by the bundled adaptive engine.');

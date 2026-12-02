@@ -37,7 +37,7 @@ jobs:
           node tests/curso90-browser-smoke.mjs
           node tests/autoaula-browser-smoke.mjs
 
-      - name: Validar candidato FSRS sem ativação
+      - name: Validar biblioteca FSRS (regressão)
         if: ${{ hashFiles('unified/fsrs-candidate.mjs') != '' }}
         run: |
           node tests/unified-fsrs.mjs

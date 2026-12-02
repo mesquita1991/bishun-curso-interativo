@@ -1,4 +1,4 @@
-// Isolated candidate: ts-fsrs 5.4.1 (FSRS-6), not enabled in the learner app.
+// Pinned official FSRS-6 engine, bundled for browser; kept as an independent testable adapter.
 import {fsrs,createEmptyCard,Rating,generatorParameters} from 'ts-fsrs';
 const engine=fsrs(generatorParameters({request_retention:.9,enable_fuzz:false}));
 export function schedule(previous,rating,now=new Date()){
