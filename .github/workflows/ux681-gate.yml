@@ -23,6 +23,8 @@ jobs:
         run: npm run check
       - name: Montar publicação sem os arquivos legados
         run: npm run build
+      - name: Validar integridade do grafo completo
+        run: node tests/unified-graph-full.mjs
       - name: Instalar navegador de teste
         run: |
           npm install --no-save --ignore-scripts playwright axe-core@4.10.3 ts-fsrs@5.4.1
@@ -40,7 +42,7 @@ jobs:
         if: ${{ hashFiles('tests/unified-browser-smoke.mjs') != '' }}
         run: node tests/unified-browser-smoke.mjs
       - name: Auditoria automatizada WCAG
-        if: ${{ hashFiles('tests/unified-axe.mjs') != '' }}
+        if: ${{ always() && hashFiles('tests/unified-axe.mjs') != '' }}
         run: node tests/unified-axe.mjs
       - name: Arquivar preview isolado (sem deploy)
         if: ${{ always() && hashFiles('unified/index.html') != '' }}
