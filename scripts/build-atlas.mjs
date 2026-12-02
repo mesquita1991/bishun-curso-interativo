@@ -39,3 +39,4 @@ await fs.writeFile(path.join(dest,'index.html'),template.replace('/*ATLAS_DATA*/
 await fs.writeFile(path.join(dest,'manifest.json'),JSON.stringify({coverage,sources,hashes,missingHistorical:radicals.filter(r=>!history[r.c]?.length).map(r=>r.c),missingOfflineHistorical:radicals.filter(r=>!history[r.c]?.some(a=>a.img)).map(r=>r.c)},null,2));
 await fs.writeFile(path.join(dest,'licenses.txt'),copying+'\n'+lgpl+'\n'+arphic+'\nhttps://github.com/skishore/makemeahanzi\n');
 console.log('ATLAS AUDIT',JSON.stringify(coverage));
+await fs.writeFile(path.join(dest,'data.json'),JSON.stringify(data));

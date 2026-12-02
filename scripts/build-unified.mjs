@@ -1,0 +1,28 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const root=process.cwd(),out=path.join(root,'dist','unified');
+await fs.mkdir(out,{recursive:true});
+const read=async p=>JSON.parse(await fs.readFile(p,'utf8'));
+const [a,m,w,meta]=await Promise.all([read('dist/atlas/data.json'),read('curso101/conteudo/modulos-001-101.json'),read('programa-12-semanas.json'),read('data/meta.json')]);
+const stages=await Promise.all(Array.from({length:9},(_,i)=>read('data/stage-'+(i+1)+'.json')));
+const chars=new Map(a.records.map(r=>[r.c,{...r,pt:[],sources:['Make Me a Hanzi']}]));
+const words=[],grammar=[],sentences=[],syllables=[],units=[];
+for(const s of stages){
+ for(const c of s.characters){let r=chars.get(c.char)||{c:c.char,p:[],d:'',ids:'',r:'',e:null,h:'',f:null,pt:[],sources:[]};r.pt.push({meaning:c.meaning,pinyin:c.pinyin,traditional:c.traditional,officialLevel:c.officialLevel,stage:c.stage,id:c.id});r.sources=[...new Set([...r.sources,'GF0025-2021 / inventário Bishun'])];chars.set(c.char,r)}
+ words.push(...s.vocabulary);grammar.push(...s.grammar);sentences.push(...s.sentences);syllables.push(...s.syllables);units.push(...s.units);
+}
+for(const r of a.radicals){if(!chars.has(r.c))chars.set(r.c,{c:r.c,p:[r.p],pt:[],sources:['Atlas GF 0011-2009']});chars.get(r.c).radicalId=r.id;}
+const radicals=a.radicals.map(r=>({...r,charId:'han:'+r.c.codePointAt(0).toString(16).toUpperCase()}));
+const modules=m.modules.map(x=>({...x,key:'module:'+x.id,radicalIds:x.radicals.map(r=>r.id)}));
+const beginner=a.beginner.map((b,i)=>({key:'intro:'+b[0],id:i+1,c:b[0],p:b[1],title:b[2],variants:b[3],mnemonic:b[4],examples:b[5].split('|').map(z=>{const [c,pt]=z.split(':');return {c,pt:pt?.trim()||''}}),note:b[6]}));
+const core={schema:1,radicals,beginner,chars:[...chars.values()],modules,weeks:w.weeks,closing:w.closing,strokes:a.strokes,history:a.history,coverage:a.coverage,meta,sourceLinks:a.sources};
+const lex={words,grammar,sentences,syllables,units};
+const audit={radicals:radicals.length,characters:chars.size,sourceAtlasCharacters:a.records.length,modules:modules.length,intro:beginner.length,weeks:w.weeks.length,words:words.length,grammar:grammar.length,sentences:sentences.length,syllables:syllables.length,units:units.length,strokeRadicals:a.coverage.strokeRadicals,historyRadicals:a.coverage.historyRadicals,historyReferenceRadicals:a.coverage.historyReferenceRadicals,sourceCounts:stages.map(s=>({stage:s.stage,characters:s.characters.length,words:s.vocabulary.length,grammar:s.grammar.length})),licensing:'Original sources and notices remain in dist/atlas/licenses.txt and source repository'};
+if(radicals.length!==201||modules.length!==101||beginner.length!==9||w.weeks.length!==12||a.records.length<9000)throw Error('Inventory gate failed');
+const byId=new Map(radicals.map(r=>[r.id,r.c]));for(const m of modules)for(const r of m.radicals)if(byId.get(r.id)!==r.hanzi)throw Error('Radical mismatch '+m.id+'/'+r.id);
+for(const [name,obj] of [['core.json',core],['lex.json',lex],['audit.json',audit]])await fs.writeFile(path.join(out,name),JSON.stringify(obj));
+for(const f of ['index.html','app.mjs','model.mjs','theme.css','sw.js','manifest.webmanifest'])await fs.copyFile('unified/'+f,path.join(out,f));
+const rev=crypto.createHash('sha256').update(await fs.readFile(path.join(out,'core.json'))).update(await fs.readFile(path.join(out,'app.mjs'))).update(await fs.readFile(path.join(out,'model.mjs'))).update(await fs.readFile(path.join(out,'theme.css'))).update(await fs.readFile(path.join(out,'index.html'))).update(await fs.readFile(path.join(out,'lex.json'))).digest('hex').slice(0,16);
+await fs.writeFile(path.join(out,'sw.js'),(await fs.readFile(path.join(out,'sw.js'),'utf8')).replace('__REVISION__',rev));
+console.log('UNIFIED AUDIT',JSON.stringify(audit));

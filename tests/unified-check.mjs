@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {fresh,migrate,record,safeState,strokeMatch,nextLesson,answer,due} from '../unified/model.mjs';
+const r=JSON.parse(fs.readFileSync('atlas/radicais.json')),m=JSON.parse(fs.readFileSync('curso101/conteudo/modulos-001-101.json')).modules,b=JSON.parse(fs.readFileSync('atlas/iniciantes.json'));
+assert.equal(r.length,201);assert.equal(m.length,101);assert.equal(b.length,9);assert.equal(new Set(r.map(x=>x.c)).size,201);
+const map=new Map(r.map(x=>[x.id,x.c]));for(const mod of m)for(const x of mod.radicals)assert.equal(map.get(x.id),x.hanzi);
+const s=fresh(),data={'bishun-atlas-v2':JSON.stringify({'人':{box:2,due:100,tries:3,correct:2}}),'bishun-course101-v1':JSON.stringify({modules:{'001':{passed:true,bestScore:10,review:{q:{step:0,dueAt:99,correctCount:1,wrongCount:0}}}}}),'bishun-curso90-v1':JSON.stringify({completed:{1:true}})};
+const store={getItem:k=>data[k]||null};migrate(s,store);assert.equal(s.cards['han:人:meaning'].due,100);assert.equal(s.completed['module:001'].score,10);assert(s.completed['week:1']);assert.equal(Object.keys(s.legacy).length,3);const before=JSON.stringify(s);migrate(s,store);assert.equal(JSON.stringify(s),before);assert.equal(safeState(s).cards['han:人:meaning'].tries,3);
+assert.equal(record(s,'han:木:meaning',true,0).due,86400000);assert.equal(record(s,'han:木:meaning',false,10).due,600010);assert(due(s,100).length>=2);
+assert(strokeMatch([[0,0],[1000,0]],[[0,0],[1000,0]]));assert(!strokeMatch([[1000,0],[0,0]],[[0,0],[1000,0]]));assert(!strokeMatch([[0,500],[1000,500]],[[0,0],[1000,0]]));
+assert(answer({type:'input',accepted:['wǒ','wo3']},'wo3'));assert(!answer({type:'input',accepted:['wǒ','wo3']},'wo'));assert(answer({type:'mc',correct:2},'2'));
+assert.equal(nextLesson(s,[{key:'intro:人'}],[{key:'module:001'}]),'intro:人');
+for(const file of ['index.html','app.mjs','model.mjs','theme.css','sw.js','manifest.webmanifest'])assert(fs.existsSync('unified/'+file));
+console.log('Unified integrity, migration, schedule, stroke and assessment checks passed');

@@ -1,0 +1,4 @@
+const CACHE='bishun-unified-__REVISION__',FILES=['./','index.html','theme.css','app.mjs','model.mjs','core.json','lex.json','audit.json','manifest.webmanifest'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('bishun-unified-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!u.pathname.startsWith(new URL('./',self.location).pathname))return;e.respondWith((async()=>{const c=await caches.open(CACHE);const v=await c.match(e.request,{ignoreSearch:true});if(v)return v;try{const r=await fetch(e.request);if(r.ok)await c.put(e.request,r.clone());return r}catch(err){if(e.request.mode==='navigate')return await c.match('./');throw err}})())});
