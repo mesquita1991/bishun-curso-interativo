@@ -32,6 +32,11 @@ jobs:
           node tests/curso90-browser-smoke.mjs
           node tests/autoaula-browser-smoke.mjs
 
+      - name: Validar candidato FSRS sem ativação
+        if: ${{ hashFiles('unified/fsrs-candidate.mjs') != '' }}
+        run: |
+          npm install --no-save --ignore-scripts ts-fsrs@5.4.1
+          node tests/unified-fsrs.mjs
       - name: Validar o preview Unified em mobile, desktop e offline
         if: ${{ hashFiles('tests/unified-browser-smoke.mjs') != '' }}
         run: node tests/unified-browser-smoke.mjs
