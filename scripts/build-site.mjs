@@ -29,3 +29,5 @@ for(const file of ['curso-101.html','curso101/curso101.css','curso101/curso101.m
 
 await import('./build-course-document.mjs');
 console.log(`Site limpo pronto: ${publicFiles.join(', ')}`);
+
+await import('./build-atlas.mjs');

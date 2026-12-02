@@ -1,0 +1,83 @@
+[
+  [
+    "人",
+    "rén",
+    "Pessoa",
+    "亻",
+    "Uma pessoa de perfil; 亻 é a forma lateral mais comum.",
+    "你: você|他: ele|休: descansar|体: corpo",
+    "休:亻+木 — pessoa e árvore; associação visual de descanso."
+  ],
+  [
+    "水",
+    "shuǐ",
+    "Água",
+    "氵氺",
+    "Imagine um curso de água e pequenas correntes laterais.",
+    "河: rio|海: mar|江: rio|洗: lavar",
+    "河:氵+可 — água é a pista semântica; 可 é o componente fonético histórico."
+  ],
+  [
+    "木",
+    "mù",
+    "Árvore",
+    "朩",
+    "Tronco vertical, galhos e raízes.",
+    "林: bosque|森: floresta|本: raiz/base|果: fruto",
+    "林:木+木; 森: três 木. Repetição visual ajuda a memorizar."
+  ],
+  [
+    "好",
+    "hǎo",
+    "Bom / boa",
+    "女+子",
+    "Caractere composto, não radical. Associe visualmente 女 e 子, sem tratar a associação como definição social.",
+    "好: bom|你好: olá|好人: boa pessoa",
+    "女+子 é a estrutura gráfica. 好 também pode ser hào em outros contextos."
+  ],
+  [
+    "手",
+    "shǒu",
+    "Mão",
+    "扌",
+    "Imagine os dedos e o movimento de uma mão.",
+    "打: bater|拉: puxar|推: empurrar|抱: abraçar",
+    "抱:扌+包 — ação da mão; 包 oferece pista fonética."
+  ],
+  [
+    "心",
+    "xīn",
+    "Coração",
+    "忄⺗",
+    "Coração como associação a estados mentais e afetivos.",
+    "想: pensar|念: lembrar|情: sentimento|怕: medo",
+    "情:忄+青 — emoção e pista fonética qīng/qíng."
+  ],
+  [
+    "女",
+    "nǚ",
+    "Mulher",
+    "",
+    "Forma antiga de figura humana ajoelhada; imagem histórica não descreve papel social moderno.",
+    "妈: mãe|她: ela|姐: irmã mais velha|妹: irmã mais nova",
+    "妈:女+马 — componente semântico e fonético."
+  ],
+  [
+    "日",
+    "rì",
+    "Sol",
+    "",
+    "Imagine um sol desenhado como círculo com marca central, regularizado em retângulo.",
+    "明: brilhante|早: cedo|时: tempo|晴: céu limpo",
+    "晴:日+青 — luz/tempo e pista fonética qīng/qíng."
+  ],
+  [
+    "火",
+    "huǒ",
+    "Fogo",
+    "灬",
+    "Imagine chamas subindo; 灬 é forma inferior associada ao fogo em certos caracteres.",
+    "灯: lâmpada|烧: queimar|炎: chama|热: calor",
+    "炎:火+火; 灬 nem sempre deriva de 火, confira a etimologia."
+  ]
+]
