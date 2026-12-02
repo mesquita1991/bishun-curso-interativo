@@ -1,0 +1,862 @@
+[
+  {
+    "id": "01",
+    "key": "dialogue:01",
+    "title": "Apresentar-se",
+    "dialogue": [
+      [
+        "A",
+        "你好！",
+        "nǐ hǎo!",
+        "Olá!"
+      ],
+      [
+        "A",
+        "我叫安娜。你呢？",
+        "wǒ jiào Ānnà. Nǐ ne?",
+        "Eu me chamo Ana. E você?"
+      ],
+      [
+        "B",
+        "你好！我叫大卫。很高兴认识你。",
+        "nǐ hǎo! Wǒ jiào Dàwèi. Hěn gāoxìng rènshi nǐ.",
+        "Olá! Eu me chamo Davi. Prazer em conhecer você."
+      ],
+      [
+        "A",
+        "我也很高兴认识你。",
+        "wǒ yě hěn gāoxìng rènshi nǐ.",
+        "Também fico muito feliz em conhecer você."
+      ]
+    ],
+    "quizzes": [
+      {
+        "id": "listen1",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "Quais são os nomes das duas pessoas?",
+        "options": [
+          "Ana e Davi",
+          "Ana e João"
+        ],
+        "correct": 0,
+        "explanation": "Ana e Davi",
+        "adapted": true
+      },
+      {
+        "id": "listen2",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "Quem pergunta 你呢？",
+        "options": [
+          "A",
+          "B"
+        ],
+        "correct": 0,
+        "explanation": "A",
+        "adapted": true
+      },
+      {
+        "id": "listen3",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "Qual expressão indica prazer em conhecer?",
+        "options": [
+          "很高兴认识你",
+          "再见"
+        ],
+        "correct": 0,
+        "explanation": "很高兴认识你",
+        "adapted": true
+      },
+      {
+        "id": "blank1",
+        "prompt": "1.我 □ 安娜。",
+        "accepted": [
+          "叫",
+          "jiao"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "叫 / jiao",
+        "loose": true
+      },
+      {
+        "id": "blank2",
+        "prompt": "2.你 □ ？",
+        "accepted": [
+          "呢",
+          "ne"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "呢 / ne",
+        "loose": true
+      },
+      {
+        "id": "blank3",
+        "prompt": "3.很高兴认识 □ 。",
+        "accepted": [
+          "你",
+          "ni"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "你 / ni",
+        "loose": true
+      },
+      {
+        "id": "blank4",
+        "prompt": "4.我 □ 很高兴认识你。",
+        "accepted": [
+          "也",
+          "ye"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "也 / ye",
+        "loose": true
+      }
+    ],
+    "order": [
+      {
+        "id": 2,
+        "text": "你好！我叫大卫。很高兴认识你。"
+      },
+      {
+        "id": 3,
+        "text": "我也很高兴认识你。"
+      },
+      {
+        "id": 1,
+        "text": "你好！我叫安娜。你呢？"
+      }
+    ],
+    "mission": "03 / SUA TAREFA FINALGrave uma conversa de 20 a 30 segundosSem consultar o diálogo, faça os dois papéis: diga a fala A, espere três segundos, responda como B e conclua como A. Use seu nome e outro nome conhecido.",
+    "rubric": [
+      "Entendi os dois nomes quando ouvi o diálogo.",
+      "Cumprimentei e usei 我叫 + nome sem ler a frase inteira.",
+      "Perguntei 你呢？ e respondi quando ouvi a pergunta.",
+      "Usei 很高兴认识你 e respondi com 我也很高兴认识你.",
+      "Usei o pinyin tonal como apoio e comparei minha gravação com o modelo de áudio."
+    ],
+    "variations": [],
+    "source": "unidade-01.html"
+  },
+  {
+    "id": "02",
+    "key": "dialogue:02",
+    "title": "Agradecer e despedir-se",
+    "dialogue": [
+      [
+        "A",
+        "你好！我叫安娜。很高兴认识你。",
+        "nǐ hǎo! Wǒ jiào Ānnà. Hěn gāoxìng rènshi nǐ.",
+        "Olá! Eu me chamo Ana. Prazer em conhecer você."
+      ],
+      [
+        "B",
+        "你好！我叫大卫。我也很高兴认识你。",
+        "nǐ hǎo! Wǒ jiào Dàwèi. Wǒ yě hěn gāoxìng rènshi nǐ.",
+        "Olá! Eu me chamo Davi. Também fico feliz em conhecer você."
+      ],
+      [
+        "A",
+        "谢谢你！",
+        "xièxie nǐ!",
+        "Obrigada!"
+      ],
+      [
+        "B",
+        "不客气。",
+        "bú kèqi.",
+        "Por nada. / Não há de quê."
+      ],
+      [
+        "A",
+        "再见！",
+        "zàijiàn!",
+        "Até logo!"
+      ],
+      [
+        "B",
+        "再见！",
+        "zàijiàn!",
+        "Até logo!"
+      ]
+    ],
+    "quizzes": [
+      {
+        "id": "listen1",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "1. Qual expressão Ana usa para agradecer?",
+        "options": [
+          "谢谢你, “obrigada”.",
+          "再见, “até logo”.",
+          "你好, “olá”."
+        ],
+        "correct": 0,
+        "explanation": "谢谢你, “obrigada”."
+      },
+      {
+        "id": "listen2",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "2. O que vem logo depois de “谢谢你”?",
+        "options": [
+          "不客气, “por nada”.",
+          "谢谢你, “obrigada”.",
+          "你好, “olá”."
+        ],
+        "correct": 0,
+        "explanation": "不客气, “por nada”."
+      },
+      {
+        "id": "listen3",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "3. Que expressão os dois usam para encerrar?",
+        "options": [
+          "很高兴认识你",
+          "再见",
+          "你呢"
+        ],
+        "correct": 1,
+        "explanation": "再见"
+      },
+      {
+        "id": "blank1",
+        "prompt": "1Agradecer: “obrigada(o)” □",
+        "accepted": [
+          "谢谢",
+          "xièxie",
+          "xie4xie",
+          "xie4xie5"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "谢谢 / xièxie / xie4xie / xie4xie5",
+        "loose": false
+      },
+      {
+        "id": "blank2",
+        "prompt": "2Responder: “por nada” □",
+        "accepted": [
+          "不客气",
+          "bú kèqi",
+          "bu2 ke4 qi",
+          "bu2 ke4 qi5"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "不客气 / bú kèqi / bu2 ke4 qi / bu2 ke4 qi5",
+        "loose": false
+      },
+      {
+        "id": "blank3",
+        "prompt": "3Despedir-se: “até logo” □",
+        "accepted": [
+          "再见",
+          "zàijiàn",
+          "zai4jian4"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "再见 / zàijiàn / zai4jian4",
+        "loose": false
+      }
+    ],
+    "order": [
+      {
+        "id": 3,
+        "text": "再见！"
+      },
+      {
+        "id": 1,
+        "text": "谢谢你！"
+      },
+      {
+        "id": 2,
+        "text": "不客气。"
+      },
+      {
+        "id": 4,
+        "text": "再见！"
+      }
+    ],
+    "mission": "03 / SUA TAREFA FINALGrave uma conversa de 20 a 30 segundosSem consultar o diálogo, encene os dois papéis. Faça uma pausa entre turnos. Use seu nome e imagine que a outra pessoa devolveu algo que você deixou cair.",
+    "rubric": [
+      "1. Retomei o cumprimento e a apresentação da Unidade 1.",
+      "2. Agradeci com 谢谢 ou 谢谢你.",
+      "3. Respondi ao agradecimento com 不客气.",
+      "4. Usei 再见 para encerrar a conversa.",
+      "5. Usei pinyin e comparei a gravação com o modelo de áudio."
+    ],
+    "variations": [
+      "Agradecer à pessoa: 谢谢 + 你",
+      "Dizer “até amanhã”: 明天见"
+    ],
+    "source": "unidade-02.html"
+  },
+  {
+    "id": "03",
+    "key": "dialogue:03",
+    "title": "Pedir informações",
+    "dialogue": [
+      [
+        "A",
+        "请问，洗手间在哪儿？",
+        "Qǐngwèn, xǐshǒujiān zài nǎr?",
+        "Com licença, onde fica o banheiro?"
+      ],
+      [
+        "B",
+        "在那儿。",
+        "Zài nàr.",
+        "Fica ali. (Davi aponta para o corredor.)"
+      ],
+      [
+        "A",
+        "谢谢你！",
+        "Xièxie nǐ!",
+        "Obrigada(o)!"
+      ],
+      [
+        "B",
+        "不客气。",
+        "Bú kèqi.",
+        "Por nada. / Não há de quê."
+      ]
+    ],
+    "quizzes": [
+      {
+        "id": "listen1",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "1. Que expressão Ana usa para iniciar o pedido com cortesia?",
+        "options": [
+          "请问, “com licença”.",
+          "谢谢你, “obrigada”.",
+          "不客气, “por nada”."
+        ],
+        "correct": 0,
+        "explanation": "请问, “com licença”."
+      },
+      {
+        "id": "listen2",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "2. O que Ana quer encontrar?",
+        "options": [
+          "请问, uma abertura cortês.",
+          "洗手间, o banheiro.",
+          "在那儿, “fica ali”."
+        ],
+        "correct": 1,
+        "explanation": "洗手间, o banheiro."
+      },
+      {
+        "id": "listen3",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "3. Como Davi indica o lugar?",
+        "options": [
+          "在那儿, “fica ali”.",
+          "在哪儿, “onde fica?”.",
+          "请问, “com licença”."
+        ],
+        "correct": 0,
+        "explanation": "在那儿, “fica ali”."
+      },
+      {
+        "id": "blank1",
+        "prompt": "1“Com licença, posso perguntar?” □",
+        "accepted": [
+          "请问",
+          "qǐngwèn",
+          "qing3wen4"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "请问 / qǐngwèn / qing3wen4",
+        "loose": false
+      },
+      {
+        "id": "blank2",
+        "prompt": "2“Onde fica?” □",
+        "accepted": [
+          "在哪儿",
+          "zài nǎr",
+          "zai4 na3r"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "在哪儿 / zài nǎr / zai4 na3r",
+        "loose": false
+      },
+      {
+        "id": "blank3",
+        "prompt": "3“Fica ali.” □",
+        "accepted": [
+          "在那儿",
+          "zài nàr",
+          "zai4 na4r"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "在那儿 / zài nàr / zai4 na4r",
+        "loose": false
+      }
+    ],
+    "order": [
+      {
+        "id": 3,
+        "text": "谢谢你！"
+      },
+      {
+        "id": 1,
+        "text": "请问，洗手间在哪儿？"
+      },
+      {
+        "id": 4,
+        "text": "不客气。"
+      },
+      {
+        "id": 2,
+        "text": "在那儿。"
+      }
+    ],
+    "mission": "03 / SUA TAREFA FINALGrave uma conversa de 20 a 30 segundosSem consultar o diálogo, encene os dois papéis. Faça uma pausa entre as falas e use o lugar escolhido na prática. A tarefa combina pergunta, indicação e cortesia.",
+    "rubric": [
+      "Usei 请问 para iniciar com cortesia.",
+      "Perguntei 洗手间在哪儿？ com as palavras na ordem do modelo.",
+      "Respondi 在那儿。 e indiquei um lugar.",
+      "Agradeci e respondi ao agradecimento.",
+      "Falei em blocos compreensíveis e usei o áudio de referência, se disponível."
+    ],
+    "variations": [
+      "Banheiro · 洗手间",
+      "Saída · 出口"
+    ],
+    "source": "unidade-03.html"
+  },
+  {
+    "id": "04",
+    "key": "dialogue:04",
+    "title": "Pedir uma bebida",
+    "dialogue": [
+      [
+        "A",
+        "你好，我想要一杯茶。",
+        "Nǐ hǎo, wǒ xiǎng yào yì bēi chá.",
+        "Olá, eu gostaria de uma xícara de chá."
+      ],
+      [
+        "B",
+        "好的。一杯茶。",
+        "Hǎo de. Yì bēi chá.",
+        "Certo. Uma xícara de chá."
+      ],
+      [
+        "A",
+        "谢谢！",
+        "Xièxie!",
+        "Obrigada(o)!"
+      ],
+      [
+        "B",
+        "不客气。",
+        "Bú kèqi.",
+        "Por nada. / Não há de quê."
+      ]
+    ],
+    "quizzes": [
+      {
+        "id": "listen1",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "Sem abrir o roteiro, responda ao que ouviu:",
+        "options": [
+          "A cliente pediu chá.",
+          "A cliente pediu café."
+        ],
+        "correct": 0,
+        "explanation": "A cliente pediu chá."
+      },
+      {
+        "id": "listen2",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "O que a atendente faz depois do pedido?",
+        "options": [
+          "Confirma: “Certo. Uma xícara de chá.”",
+          "Pergunta onde fica o banheiro."
+        ],
+        "correct": 0,
+        "explanation": "Confirma: “Certo. Uma xícara de chá.”"
+      },
+      {
+        "id": "listen3",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "Como a cliente agradece?",
+        "options": [
+          "谢谢。 xièxie",
+          "再见。 zàijiàn"
+        ],
+        "correct": 0,
+        "explanation": "谢谢。 xièxie"
+      },
+      {
+        "id": "blank1",
+        "prompt": "1Eu gostaria de… □",
+        "accepted": [
+          "想要",
+          "xiǎngyào",
+          "xiang3yao4"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "想要 / xiǎngyào / xiang3yao4",
+        "loose": false
+      },
+      {
+        "id": "blank2",
+        "prompt": "2Uma xícara… □",
+        "accepted": [
+          "一杯",
+          "yìbēi",
+          "yi4bei1"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "一杯 / yìbēi / yi4bei1",
+        "loose": false
+      },
+      {
+        "id": "blank3",
+        "prompt": "3Chá □",
+        "accepted": [
+          "茶",
+          "chá",
+          "cha2"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "茶 / chá / cha2",
+        "loose": false
+      }
+    ],
+    "order": [
+      {
+        "id": 2,
+        "text": "好的。一杯茶。"
+      },
+      {
+        "id": 4,
+        "text": "不客气。"
+      },
+      {
+        "id": 1,
+        "text": "你好，我想要一杯茶。"
+      },
+      {
+        "id": 3,
+        "text": "谢谢！"
+      }
+    ],
+    "mission": "03 / TAREFA FINALFaça um pedido completoImagine que chegou a um balcão de bebidas. Escolha chá, água ou café. Peça, escute a confirmação e agradeça. Faça os dois papéis se estiver estudando só.",
+    "rubric": [
+      "Entendi qual bebida foi pedida no diálogo.",
+      "Usei 我想要 para dizer o que gostaria de pedir.",
+      "Usei 一杯 antes do nome da bebida.",
+      "Troquei a bebida e mantive o padrão do pedido.",
+      "Falei o pedido, agradeci e comparei com um modelo de mandarim quando havia áudio."
+    ],
+    "variations": [
+      "chá · 茶",
+      "água · 水",
+      "café · 咖啡"
+    ],
+    "source": "unidade-04.html"
+  },
+  {
+    "id": "05",
+    "key": "dialogue:05",
+    "title": "Pedir uma refeição",
+    "dialogue": [
+      [
+        "A",
+        "你好，我想要一碗面条。",
+        "Nǐ hǎo, wǒ xiǎng yào yì wǎn miàntiáo.",
+        "Olá, eu gostaria de uma tigela de macarrão."
+      ],
+      [
+        "B",
+        "好的。一碗面条。",
+        "Hǎo de. Yì wǎn miàntiáo.",
+        "Certo. Uma tigela de macarrão."
+      ],
+      [
+        "A",
+        "谢谢！",
+        "Xièxie!",
+        "Obrigada(o)!"
+      ],
+      [
+        "B",
+        "不客气。",
+        "Bú kèqi.",
+        "Por nada. / Não há de quê."
+      ]
+    ],
+    "quizzes": [
+      {
+        "id": "listen1",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "Sem abrir o roteiro, responda ao que ouviu:",
+        "options": [
+          "A pessoa pediu macarrão.",
+          "A pessoa pediu arroz."
+        ],
+        "correct": 0,
+        "explanation": "A pessoa pediu macarrão."
+      },
+      {
+        "id": "listen2",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "O que a atendente faz depois do pedido?",
+        "options": [
+          "Confirma: “Certo. Uma tigela de macarrão.”",
+          "Pergunta onde fica o banheiro."
+        ],
+        "correct": 0,
+        "explanation": "Confirma: “Certo. Uma tigela de macarrão.”"
+      },
+      {
+        "id": "listen3",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "Como a pessoa agradece?",
+        "options": [
+          "谢谢。 xièxie",
+          "再见。 zàijiàn"
+        ],
+        "correct": 0,
+        "explanation": "谢谢。 xièxie"
+      },
+      {
+        "id": "blank1",
+        "prompt": "1Eu gostaria de… □",
+        "accepted": [
+          "想要",
+          "xiǎngyào",
+          "xiang3yao4"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "想要 / xiǎngyào / xiang3yao4",
+        "loose": false
+      },
+      {
+        "id": "blank2",
+        "prompt": "2Uma tigela… □",
+        "accepted": [
+          "一碗",
+          "yìwǎn",
+          "yi4wan3"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "一碗 / yìwǎn / yi4wan3",
+        "loose": false
+      },
+      {
+        "id": "blank3",
+        "prompt": "3Macarrão □",
+        "accepted": [
+          "面条",
+          "miàntiáo",
+          "mian4tiao2"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "面条 / miàntiáo / mian4tiao2",
+        "loose": false
+      }
+    ],
+    "order": [
+      {
+        "id": 2,
+        "text": "好的。一碗面条。"
+      },
+      {
+        "id": 4,
+        "text": "不客气。"
+      },
+      {
+        "id": 1,
+        "text": "你好，我想要一碗面条。"
+      },
+      {
+        "id": 3,
+        "text": "谢谢！"
+      }
+    ],
+    "mission": "03 / TAREFA FINALFaça um pedido completoImagine que chegou a um restaurante simples. Escolha macarrão ou arroz cozido. Peça uma tigela, escute a confirmação e agradeça. Faça os dois papéis se estiver estudando só.",
+    "rubric": [
+      "Entendi qual prato foi pedido no diálogo.",
+      "Usei 我想要 para dizer o que gostaria de pedir.",
+      "Usei 一碗 antes do nome do prato.",
+      "Troquei o prato e mantive o padrão do pedido.",
+      "Falei o pedido, agradeci e comparei com um modelo de mandarim quando havia áudio."
+    ],
+    "variations": [
+      "macarrão · 面条",
+      "arroz cozido · 米饭"
+    ],
+    "source": "unidade-05.html"
+  },
+  {
+    "id": "06",
+    "key": "dialogue:06",
+    "title": "Perguntar o preço",
+    "dialogue": [
+      [
+        "A",
+        "请问，这碗面条多少钱？",
+        "Qǐngwèn, zhè wǎn miàntiáo duōshǎo qián?",
+        "Com licença, quanto custa esta tigela de macarrão?"
+      ],
+      [
+        "B",
+        "十八块钱。",
+        "Shíbā kuài qián.",
+        "Dezoito yuans."
+      ],
+      [
+        "A",
+        "好的，我想要一碗面条。谢谢！",
+        "Hǎo de, wǒ xiǎng yào yì wǎn miàntiáo. Xièxie!",
+        "Certo, eu gostaria de uma tigela de macarrão. Obrigada(o)!"
+      ],
+      [
+        "B",
+        "好的。不客气。",
+        "Hǎo de. Bú kèqi.",
+        "Certo. Por nada."
+      ]
+    ],
+    "quizzes": [
+      {
+        "id": "listen1",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "Sem abrir o roteiro, responda ao que ouviu:",
+        "options": [
+          "A pessoa pergunta quanto custa a tigela de macarrão.",
+          "A pessoa pergunta onde fica o banheiro."
+        ],
+        "correct": 0,
+        "explanation": "A pessoa pergunta quanto custa a tigela de macarrão."
+      },
+      {
+        "id": "listen2",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "Qual valor a pessoa que atende informa?",
+        "options": [
+          "Dezoito yuans.",
+          "Doze yuans."
+        ],
+        "correct": 0,
+        "explanation": "Dezoito yuans."
+      },
+      {
+        "id": "listen3",
+        "type": "mc",
+        "area": "compreensão",
+        "prompt": "O que A faz depois de ouvir o preço?",
+        "options": [
+          "Confirma o pedido e agradece.",
+          "Troca o prato por uma bebida."
+        ],
+        "correct": 0,
+        "explanation": "Confirma o pedido e agradece."
+      },
+      {
+        "id": "blank1",
+        "prompt": "1Quanto custa? (duōshǎo qián) □",
+        "accepted": [
+          "多少钱",
+          "duōshǎoqián",
+          "duo1shao3qian2"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "多少钱 / duōshǎoqián / duo1shao3qian2",
+        "loose": false
+      },
+      {
+        "id": "blank2",
+        "prompt": "2Dezoito □",
+        "accepted": [
+          "十八",
+          "shíbā",
+          "shi2ba1"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "十八 / shíbā / shi2ba1",
+        "loose": false
+      },
+      {
+        "id": "blank3",
+        "prompt": "3A unidade de preço coloquial em 块钱 □",
+        "accepted": [
+          "块钱",
+          "kuàiqián",
+          "kuai4qian2"
+        ],
+        "type": "input",
+        "area": "recuperação",
+        "explanation": "块钱 / kuàiqián / kuai4qian2",
+        "loose": false
+      }
+    ],
+    "order": [
+      {
+        "id": 2,
+        "text": "十八块钱。"
+      },
+      {
+        "id": 4,
+        "text": "好的。不客气。"
+      },
+      {
+        "id": 1,
+        "text": "请问，这碗面条多少钱？"
+      },
+      {
+        "id": 3,
+        "text": "好的，我想要一碗面条。谢谢！"
+      }
+    ],
+    "mission": "03 / TAREFA FINALPergunte o preço e conclua o pedidoGrave uma conversa curta com os dois papéis. Pergunte o preço de uma tigela de macarrão, compreenda a resposta, confirme o pedido e agradeça. Depois repita trocando por café.",
+    "rubric": [
+      "Entendi qual era a pergunta sobre o preço.",
+      "Identifiquei o preço de dezoito yuans no diálogo.",
+      "Perguntei usando item + 多少钱.",
+      "Confirmei o pedido depois de ouvir o preço.",
+      "Falei e comparei com o áudio, se ele estava disponível."
+    ],
+    "variations": [
+      "tigela de macarrão · 面条",
+      "xícara de café · 咖啡"
+    ],
+    "source": "unidade-06.html"
+  }
+]
