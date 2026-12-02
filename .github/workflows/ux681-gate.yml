@@ -31,3 +31,14 @@ jobs:
         run: |
           node tests/curso90-browser-smoke.mjs
           node tests/autoaula-browser-smoke.mjs
+
+      - name: Validar o preview Unified em mobile, desktop e offline
+        if: ${{ hashFiles('tests/unified-browser-smoke.mjs') != '' }}
+        run: node tests/unified-browser-smoke.mjs
+      - name: Arquivar preview isolado (sem deploy)
+        if: ${{ hashFiles('unified/index.html') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: bishun-unified-preview
+          path: dist
+          retention-days: 7
