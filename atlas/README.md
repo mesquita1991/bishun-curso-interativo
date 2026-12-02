@@ -10,3 +10,5 @@
 - A avaliação manuscrita mede distância de trajetórias reamostradas, direção, posição e sequência; não substitui revisão por professor.
 - Progresso local por navegador; arquivos offline e site não sincronizam necessariamente. Não há dependências de runtime externas.
 - Manifesto de auditoria e licenças em /atlas/manifest.json e /atlas/licenses.txt após build. Cobertura paleográfica e de traços é calculada, não presumida.
+
+Se o CDN Wikimedia limitar downloads, as referências e licenças verificadas permanecem no atlas com carregamento sob demanda e link para o acervo. A cobertura offline é distinguida da cobertura de referências; as nove lições são priorizadas na incorporação.
