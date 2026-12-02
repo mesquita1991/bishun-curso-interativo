@@ -1,7 +1,7 @@
 name: Bǐshùn — validação da auto-aula
 on:
   push:
-    branches: [main]
+    branches: [main, unified-v3]
   pull_request:
     branches: [main]
   workflow_dispatch:
