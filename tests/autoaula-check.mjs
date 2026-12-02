@@ -34,8 +34,8 @@ const rubricLogic=js.slice(js.indexOf('function updateRubric'),js.indexOf("$('#r
 assert.ok(!rubricLogic.includes('state.completed.task=true'),'Preencher a autoavaliação não deve registrar a tarefa como concluída.');
 for(const feature of ['@media(max-width:640px)',':focus-visible','prefers-reduced-motion','aria-live','skip-link'])assert.ok(css.includes(feature)||html.includes(feature),'Acessibilidade/responsividade ausente: '+feature);
 for(const file of ['single-page.js','pedagogia-semanal.js','library-lite.js','curriculum-data.js','didatica-12-semanas.json','data/stage-1.json','manual-catalogo.json','archive/legacy-1.json','programa-12-semanas.json'])assert.ok(fs.existsSync(file),'Legado não preservado no repositório: '+file);
-const workflow=fs.readFileSync('.github/workflows/deploy-autoaula.yml','utf8');
-assert.ok(workflow.includes('path: dist'),'A publicação deve partir do pacote filtrado.');
+const workflow=fs.readFileSync('.github/workflows/ux681-gate.yml','utf8');
+assert.ok(workflow.includes('path: dist')&&workflow.includes('actions/deploy-pages@v4')&&workflow.includes("github.ref == 'refs/heads/main'")&&workflow.includes('needs: verify'),'A publicação deve partir do mesmo artefato validado e apenas de main.');
 const unit2=fs.readFileSync('unidade-02.html','utf8');
 const unit2js=fs.readFileSync('autoaula-02.js','utf8');
 const unit2css=fs.readFileSync('autoaula-02.css','utf8');

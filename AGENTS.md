@@ -21,4 +21,4 @@ Aplica-se a todas as alterações, inclusive tarefas assistidas por IA.
 
 ## Baseline
 
-Execução #120, SHA 9b4f5c7ea5a43f6517e9d99bd79550737b5ac8ee, aprovada integralmente (grafo, navegador mobile/desktop, offline, FSRS candidato, axe e preview). A implementação 3.4 deve permanecer suspensa até nova autorização.
+Execução #120, SHA 9b4f5c7ea5a43f6517e9d99bd79550737b5ac8ee, aprovada integralmente (grafo, navegador mobile/desktop, offline, FSRS candidato, axe e preview). A implementação 3.4 foi autorizada expressamente pelo usuário nesta solicitação; todo deploy permanece condicionado aos gates integrais.

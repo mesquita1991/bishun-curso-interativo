@@ -17,16 +17,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Instalar dependências fixadas em lote
+        run: npm install --no-save --ignore-scripts playwright axe-core@4.10.3 ts-fsrs@5.4.1 esbuild@0.25.12
       - name: Verificar a aula ativa e a preservação do legado
         run: npm run check
+      - name: Validar motor BKT, IRT, seleção e geração de itens
+        run: node tests/unified-assessment-check.mjs
       - name: Montar publicação sem os arquivos legados
         run: npm run build
       - name: Validar integridade do grafo completo
         run: node tests/unified-graph-full.mjs
       - name: Instalar navegador de teste
         run: |
-          npm install --no-save --ignore-scripts playwright axe-core@4.10.3 ts-fsrs@5.4.1
           npx playwright install --with-deps chromium
+      - name: Verificar pacote FSRS incorporado ao navegador
+        run: node tests/unified-fsrs-browser-check.mjs
       - name: Testar os exercícios, progresso, rubricagem e telas reais
         run: |
           node tests/curso90-browser-smoke.mjs
@@ -40,7 +45,7 @@ jobs:
         if: ${{ hashFiles('tests/unified-browser-smoke.mjs') != '' }}
         run: node tests/unified-browser-smoke.mjs
       - name: Auditoria automatizada WCAG
-        if: ${{ always() && hashFiles('tests/unified-axe.mjs') != '' }}
+        if: ${{ success() && hashFiles('tests/unified-axe.mjs') != '' }}
         run: node tests/unified-axe.mjs
       - name: Arquivar preview isolado (sem deploy)
         if: ${{ always() && hashFiles('unified/index.html') != '' }}
