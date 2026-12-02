@@ -8,3 +8,8 @@ export function rankActivities(graph,state,order,now=Date.now()){
  return scored.sort((a,b)=>b.priority-a.priority||a.order-b.order);
 }
 export function overlap(graph,id,e){const a=graph.activities[id];if(!a)return [];return a.skills.filter(k=>e[k]?.status==='consolidando');}
+
+export function reviewGroup(graph,id){const x=graph?.assessment[id];return x?.strength==='direct'&&x.competencies.length===1&&x.competencies[0].startsWith('competency:identificar_radical:radical:')?x.competencies[0]:null}
+export function reviewQueue(graph,state,now=Date.now()){const cooldown=new Map();for(const [id,c] of Object.entries(state.cards)){const k=reviewGroup(graph,id);if(k&&Number.isFinite(c.groupReviewedAt)&&Number.isFinite(c.groupUntil)){const old=cooldown.get(k);if(!old||c.groupReviewedAt>old.at)cooldown.set(k,{at:c.groupReviewedAt,until:c.groupUntil})}}
+ const all=Object.entries(state.cards).filter(([,r])=>r.due<=now).sort((a,b)=>a[1].due-b[1].due||a[0].localeCompare(b[0]));const seen=new Set();return all.filter(([id,r])=>{const k=reviewGroup(graph,id);if(!k)return true;const cool=cooldown.get(k),last=r.history?.at(-1);if(cool&&cool.until>now&&(!last||last.at<=cool.at))return false;if(seen.has(k))return false;seen.add(k);return true})}
+export function markGroupReview(graph,state,id,now=Date.now()){const r=state.cards[id];if(r&&reviewGroup(graph,id)){r.groupReviewedAt=now;r.groupUntil=r.due}}
