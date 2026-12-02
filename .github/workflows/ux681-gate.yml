@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: '22'
       - name: Instalar dependências fixadas em lote
-        run: npm install --no-save --ignore-scripts playwright axe-core@4.10.3 ts-fsrs@5.4.1 esbuild@0.25.12
+        run: npm install --include=dev --no-save --ignore-scripts playwright axe-core@4.10.3
       - name: Verificar a aula ativa e a preservação do legado
         run: npm run check
       - name: Validar motor BKT, IRT, seleção e geração de itens

@@ -7,5 +7,9 @@
     "build": "node scripts/build-site.mjs",
     "check": "node --check inicio.js && node --check autoaula.js && node --check autoaula-02.js && node --check autoaula-03.js && node --check autoaula-04.js && node --check autoaula-05.js && node --check autoaula-06.js && node tests/autoaula-check.mjs && node tests/curso90-integrity-check.mjs && node tests/curso101-check.mjs && node --check unified/app.mjs && node --check unified/model.mjs && node --check scripts/build-unified.mjs && node tests/unified-check.mjs && node --check unified/graph.mjs && node --check unified/adaptive.mjs && node tests/unified-graph-check.mjs && node --check unified/learner.mjs && node tests/unified-learner-check.mjs"
   },
-  "description": "Bǐshùn: auto-aula independente de mandarim com prática de apresentação, tons e revisão espaçada."
+  "description": "Bǐshùn: auto-aula independente de mandarim com prática de apresentação, tons e revisão espaçada.",
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "ts-fsrs": "5.4.1"
+  }
 }
