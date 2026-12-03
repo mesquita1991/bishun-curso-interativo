@@ -1,13 +1,11 @@
 name: Bǐshùn — validação da auto-aula
 on:
   push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+    branches: [main, unified-v3]
   workflow_dispatch:
 concurrency:
   group: bishun-single-page-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 permissions:
   contents: read
 jobs:
@@ -19,15 +17,59 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Instalar dependências fixadas em lote
+        run: npm install --include=dev --no-save --ignore-scripts playwright axe-core@4.10.3
       - name: Verificar a aula ativa e a preservação do legado
         run: npm run check
+      - name: Validar motor BKT, IRT, seleção e geração de itens
+        run: node tests/unified-assessment-check.mjs
       - name: Montar publicação sem os arquivos legados
         run: npm run build
+      - name: Validar integridade do grafo completo
+        run: node tests/unified-graph-full.mjs
       - name: Instalar navegador de teste
         run: |
-          npm install --no-save playwright axe-core@4.10.3
           npx playwright install --with-deps chromium
+      - name: Verificar pacote FSRS incorporado ao navegador
+        run: node tests/unified-fsrs-browser-check.mjs
       - name: Testar os exercícios, progresso, rubricagem e telas reais
         run: |
           node tests/curso90-browser-smoke.mjs
           node tests/autoaula-browser-smoke.mjs
+
+      - name: Validar biblioteca FSRS (regressão)
+        if: ${{ hashFiles('unified/fsrs-candidate.mjs') != '' }}
+        run: |
+          node tests/unified-fsrs.mjs
+      - name: Validar o preview Unified em mobile, desktop e offline
+        if: ${{ hashFiles('tests/unified-browser-smoke.mjs') != '' }}
+        run: node tests/unified-browser-smoke.mjs
+      - name: Auditoria automatizada WCAG
+        if: ${{ success() && hashFiles('tests/unified-axe.mjs') != '' }}
+        run: node tests/unified-axe.mjs
+      - name: Arquivar preview isolado (sem deploy)
+        if: ${{ always() && hashFiles('unified/index.html') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: bishun-unified-preview
+          path: dist
+          retention-days: 7
+      - name: Preparar publicação a partir do build validado
+        if: ${{ success() && github.ref == 'refs/heads/main' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  publish:
+    if: ${{ github.ref == 'refs/heads/main' && success() }}
+    needs: verify
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

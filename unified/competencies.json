@@ -1,0 +1,1996 @@
+{
+  "version": 1,
+  "dialogueWeeks": {
+    "01": 1,
+    "02": 1,
+    "03": 5,
+    "04": 4,
+    "05": 4,
+    "06": 4
+  },
+  "modules": [
+    {
+      "id": "001",
+      "links": [
+        {
+          "week": 1,
+          "characters": [
+            "我",
+            "你"
+          ],
+          "words": [
+            "我",
+            "你"
+          ]
+        },
+        {
+          "week": 12,
+          "characters": [
+            "我",
+            "你"
+          ],
+          "words": [
+            "我",
+            "你"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "002",
+      "links": [
+        {
+          "week": 2,
+          "characters": [
+            "他",
+            "她"
+          ],
+          "words": [
+            "他",
+            "她"
+          ]
+        },
+        {
+          "week": 7,
+          "characters": [],
+          "words": [
+            "我们"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:001"
+      ]
+    },
+    {
+      "id": "003",
+      "links": [
+        {
+          "week": 1,
+          "characters": [
+            "是"
+          ],
+          "words": [
+            "是",
+            "人"
+          ]
+        },
+        {
+          "week": 2,
+          "characters": [
+            "生"
+          ],
+          "words": []
+        },
+        {
+          "week": 3,
+          "characters": [
+            "学"
+          ],
+          "words": []
+        },
+        {
+          "week": 9,
+          "characters": [
+            "是"
+          ],
+          "words": []
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:002"
+      ]
+    },
+    {
+      "id": "004",
+      "links": [
+        {
+          "week": 2,
+          "characters": [
+            "老",
+            "师"
+          ],
+          "words": [
+            "老师"
+          ]
+        },
+        {
+          "week": 4,
+          "characters": [
+            "不"
+          ],
+          "words": [
+            "不"
+          ]
+        },
+        {
+          "week": 1,
+          "characters": [
+            "是"
+          ],
+          "words": []
+        },
+        {
+          "week": 6,
+          "characters": [
+            "不"
+          ],
+          "words": []
+        },
+        {
+          "week": 9,
+          "characters": [
+            "是"
+          ],
+          "words": []
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:003"
+      ]
+    },
+    {
+      "id": "005",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:004"
+      ]
+    },
+    {
+      "id": "006",
+      "links": [
+        {
+          "week": 1,
+          "characters": [],
+          "words": [
+            "名字"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:005"
+      ]
+    },
+    {
+      "id": "007",
+      "links": [
+        {
+          "week": 1,
+          "characters": [],
+          "words": [
+            "谢谢"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:006"
+      ]
+    },
+    {
+      "id": "008",
+      "links": [
+        {
+          "week": 12,
+          "characters": [],
+          "words": [
+            "明天",
+            "再见"
+          ]
+        },
+        {
+          "week": 1,
+          "characters": [],
+          "words": [
+            "再见"
+          ]
+        },
+        {
+          "week": 3,
+          "characters": [],
+          "words": [
+            "明天"
+          ]
+        },
+        {
+          "week": 6,
+          "characters": [],
+          "words": [
+            "明天"
+          ]
+        },
+        {
+          "week": 7,
+          "characters": [],
+          "words": [
+            "明天"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:007"
+      ]
+    },
+    {
+      "id": "009",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:008"
+      ]
+    },
+    {
+      "id": "010",
+      "links": [
+        {
+          "week": 1,
+          "characters": [],
+          "words": [
+            "什么"
+          ]
+        },
+        {
+          "week": 5,
+          "characters": [
+            "哪"
+          ],
+          "words": []
+        },
+        {
+          "week": 10,
+          "characters": [
+            "哪"
+          ],
+          "words": []
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:009"
+      ]
+    },
+    {
+      "id": "011",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:010"
+      ]
+    },
+    {
+      "id": "012",
+      "links": [
+        {
+          "week": 1,
+          "characters": [],
+          "words": [
+            "中国"
+          ]
+        },
+        {
+          "week": 8,
+          "characters": [],
+          "words": [
+            "中国"
+          ]
+        },
+        {
+          "week": 9,
+          "characters": [],
+          "words": [
+            "中国"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:011"
+      ]
+    },
+    {
+      "id": "013",
+      "links": [
+        {
+          "week": 3,
+          "characters": [],
+          "words": [
+            "今天",
+            "明天",
+            "昨天"
+          ]
+        },
+        {
+          "week": 6,
+          "characters": [],
+          "words": [
+            "今天",
+            "明天"
+          ]
+        },
+        {
+          "week": 7,
+          "characters": [],
+          "words": [
+            "今天",
+            "明天"
+          ]
+        },
+        {
+          "week": 12,
+          "characters": [],
+          "words": [
+            "昨天",
+            "明天"
+          ]
+        },
+        {
+          "week": 8,
+          "characters": [],
+          "words": [
+            "昨天"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:012"
+      ]
+    },
+    {
+      "id": "014",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:013"
+      ]
+    },
+    {
+      "id": "015",
+      "links": [
+        {
+          "week": 3,
+          "characters": [],
+          "words": [
+            "现在"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:014"
+      ]
+    },
+    {
+      "id": "016",
+      "links": [
+        {
+          "week": 2,
+          "characters": [],
+          "words": [
+            "有",
+            "没有"
+          ]
+        },
+        {
+          "week": 5,
+          "characters": [],
+          "words": [
+            "有"
+          ]
+        },
+        {
+          "week": 8,
+          "characters": [],
+          "words": [
+            "没有"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:015"
+      ]
+    },
+    {
+      "id": "017",
+      "links": [
+        {
+          "week": 2,
+          "characters": [],
+          "words": [
+            "爸爸",
+            "妈妈"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:016"
+      ]
+    },
+    {
+      "id": "018",
+      "links": [
+        {
+          "week": 5,
+          "characters": [],
+          "words": [
+            "这里"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:017"
+      ]
+    },
+    {
+      "id": "019",
+      "links": [
+        {
+          "week": 4,
+          "characters": [],
+          "words": [
+            "想",
+            "要"
+          ]
+        },
+        {
+          "week": 6,
+          "characters": [
+            "想"
+          ],
+          "words": [
+            "想"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:018"
+      ]
+    },
+    {
+      "id": "020",
+      "links": [
+        {
+          "week": 6,
+          "characters": [
+            "会"
+          ],
+          "words": [
+            "会"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:019"
+      ]
+    },
+    {
+      "id": "021",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:020"
+      ]
+    },
+    {
+      "id": "022",
+      "links": [
+        {
+          "week": 4,
+          "characters": [],
+          "words": [
+            "喜欢"
+          ]
+        },
+        {
+          "week": 9,
+          "characters": [],
+          "words": [
+            "喜欢"
+          ]
+        },
+        {
+          "week": 10,
+          "characters": [],
+          "words": [
+            "喜欢"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:021"
+      ]
+    },
+    {
+      "id": "023",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:022"
+      ]
+    },
+    {
+      "id": "024",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:023"
+      ]
+    },
+    {
+      "id": "025",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:024"
+      ]
+    },
+    {
+      "id": "026",
+      "links": [
+        {
+          "week": 10,
+          "characters": [
+            "比"
+          ],
+          "words": [
+            "比"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:025"
+      ]
+    },
+    {
+      "id": "027",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:026"
+      ]
+    },
+    {
+      "id": "028",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:027"
+      ]
+    },
+    {
+      "id": "029",
+      "links": [
+        {
+          "week": 8,
+          "characters": [
+            "去"
+          ],
+          "words": [
+            "去"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:028"
+      ]
+    },
+    {
+      "id": "030",
+      "links": [
+        {
+          "week": 3,
+          "characters": [],
+          "words": [
+            "早上",
+            "起床"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:029"
+      ]
+    },
+    {
+      "id": "031",
+      "links": [
+        {
+          "week": 2,
+          "characters": [],
+          "words": [
+            "医生",
+            "工作"
+          ]
+        },
+        {
+          "week": 8,
+          "characters": [],
+          "words": [
+            "工作"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:030"
+      ]
+    },
+    {
+      "id": "032",
+      "links": [
+        {
+          "week": 3,
+          "characters": [],
+          "words": [
+            "学习"
+          ]
+        },
+        {
+          "week": 5,
+          "characters": [],
+          "words": [
+            "学校"
+          ]
+        },
+        {
+          "week": 9,
+          "characters": [],
+          "words": [
+            "学习"
+          ]
+        },
+        {
+          "week": 12,
+          "characters": [],
+          "words": [
+            "学习"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:031"
+      ]
+    },
+    {
+      "id": "033",
+      "links": [
+        {
+          "week": 1,
+          "characters": [],
+          "words": [
+            "中文"
+          ]
+        },
+        {
+          "week": 6,
+          "characters": [],
+          "words": [
+            "中文"
+          ]
+        },
+        {
+          "week": 9,
+          "characters": [],
+          "words": [
+            "中文"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:032"
+      ]
+    },
+    {
+      "id": "034",
+      "links": [
+        {
+          "week": 6,
+          "characters": [
+            "能"
+          ],
+          "words": [
+            "能",
+            "可以"
+          ]
+        },
+        {
+          "week": 7,
+          "characters": [],
+          "words": [
+            "可以"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:033"
+      ]
+    },
+    {
+      "id": "035",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:034"
+      ]
+    },
+    {
+      "id": "036",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:035"
+      ]
+    },
+    {
+      "id": "037",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:036"
+      ]
+    },
+    {
+      "id": "038",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:037"
+      ]
+    },
+    {
+      "id": "039",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:038"
+      ]
+    },
+    {
+      "id": "040",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:039"
+      ]
+    },
+    {
+      "id": "041",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:040"
+      ]
+    },
+    {
+      "id": "042",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:041"
+      ]
+    },
+    {
+      "id": "043",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:042"
+      ]
+    },
+    {
+      "id": "044",
+      "links": [
+        {
+          "week": 7,
+          "characters": [],
+          "words": [
+            "见面"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:043"
+      ]
+    },
+    {
+      "id": "045",
+      "links": [
+        {
+          "week": 10,
+          "characters": [],
+          "words": [
+            "选择"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:044"
+      ]
+    },
+    {
+      "id": "046",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:045"
+      ]
+    },
+    {
+      "id": "047",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:046"
+      ]
+    },
+    {
+      "id": "048",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:047"
+      ]
+    },
+    {
+      "id": "049",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:048"
+      ]
+    },
+    {
+      "id": "050",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:049"
+      ]
+    },
+    {
+      "id": "051",
+      "links": [
+        {
+          "week": 8,
+          "characters": [],
+          "words": [
+            "以前"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:050"
+      ]
+    },
+    {
+      "id": "052",
+      "links": [
+        {
+          "week": 9,
+          "characters": [],
+          "words": [
+            "因为"
+          ]
+        },
+        {
+          "week": 12,
+          "characters": [],
+          "words": [
+            "因为"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:051"
+      ]
+    },
+    {
+      "id": "053",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:052"
+      ]
+    },
+    {
+      "id": "054",
+      "links": [
+        {
+          "week": 9,
+          "characters": [],
+          "words": [
+            "但是"
+          ]
+        },
+        {
+          "week": 12,
+          "characters": [],
+          "words": [
+            "但是"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:053"
+      ]
+    },
+    {
+      "id": "055",
+      "links": [
+        {
+          "week": 11,
+          "characters": [
+            "请"
+          ],
+          "words": [
+            "请",
+            "帮忙"
+          ]
+        },
+        {
+          "week": 6,
+          "characters": [],
+          "words": [
+            "帮忙"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:054"
+      ]
+    },
+    {
+      "id": "056",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:055"
+      ]
+    },
+    {
+      "id": "057",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:056"
+      ]
+    },
+    {
+      "id": "058",
+      "links": [
+        {
+          "week": 5,
+          "characters": [],
+          "words": [
+            "医院"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:057"
+      ]
+    },
+    {
+      "id": "059",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:058"
+      ]
+    },
+    {
+      "id": "060",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:059"
+      ]
+    },
+    {
+      "id": "061",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:060"
+      ]
+    },
+    {
+      "id": "062",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:061"
+      ]
+    },
+    {
+      "id": "063",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:062"
+      ]
+    },
+    {
+      "id": "064",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:063"
+      ]
+    },
+    {
+      "id": "065",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:064"
+      ]
+    },
+    {
+      "id": "066",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:065"
+      ]
+    },
+    {
+      "id": "067",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:066"
+      ]
+    },
+    {
+      "id": "068",
+      "links": [
+        {
+          "week": 9,
+          "characters": [],
+          "words": [
+            "觉得",
+            "认为"
+          ]
+        },
+        {
+          "week": 12,
+          "characters": [],
+          "words": [
+            "觉得"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:067"
+      ]
+    },
+    {
+      "id": "069",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:068"
+      ]
+    },
+    {
+      "id": "070",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:069"
+      ]
+    },
+    {
+      "id": "071",
+      "links": [
+        {
+          "week": 2,
+          "characters": [],
+          "words": [
+            "朋友"
+          ]
+        }
+      ],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:070"
+      ]
+    },
+    {
+      "id": "072",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:071"
+      ]
+    },
+    {
+      "id": "073",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:072"
+      ]
+    },
+    {
+      "id": "074",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:073"
+      ]
+    },
+    {
+      "id": "075",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:074"
+      ]
+    },
+    {
+      "id": "076",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:075"
+      ]
+    },
+    {
+      "id": "077",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:076"
+      ]
+    },
+    {
+      "id": "078",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:077"
+      ]
+    },
+    {
+      "id": "079",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:078"
+      ]
+    },
+    {
+      "id": "080",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:079"
+      ]
+    },
+    {
+      "id": "081",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:080"
+      ]
+    },
+    {
+      "id": "082",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:081"
+      ]
+    },
+    {
+      "id": "083",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:082"
+      ]
+    },
+    {
+      "id": "084",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:083"
+      ]
+    },
+    {
+      "id": "085",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:084"
+      ]
+    },
+    {
+      "id": "086",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:085"
+      ]
+    },
+    {
+      "id": "087",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:086"
+      ]
+    },
+    {
+      "id": "088",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:087"
+      ]
+    },
+    {
+      "id": "089",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:088"
+      ]
+    },
+    {
+      "id": "090",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:089"
+      ]
+    },
+    {
+      "id": "091",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:090"
+      ]
+    },
+    {
+      "id": "092",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:091"
+      ]
+    },
+    {
+      "id": "093",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:092"
+      ]
+    },
+    {
+      "id": "094",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:093"
+      ]
+    },
+    {
+      "id": "095",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:094"
+      ]
+    },
+    {
+      "id": "096",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:095"
+      ]
+    },
+    {
+      "id": "097",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:096"
+      ]
+    },
+    {
+      "id": "098",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:097"
+      ]
+    },
+    {
+      "id": "099",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:098"
+      ]
+    },
+    {
+      "id": "100",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta"
+      ],
+      "prerequisites": [
+        "module:099"
+      ]
+    },
+    {
+      "id": "101",
+      "links": [],
+      "skills": [
+        "radical",
+        "caractere",
+        "pinyin",
+        "gramática",
+        "escuta",
+        "leitura"
+      ],
+      "prerequisites": [
+        "module:100"
+      ]
+    }
+  ],
+  "policy": "Correspondência literal, não equivalência de competência. Pré-requisitos de sequência são recomendações; não dispensam avaliações."
+}

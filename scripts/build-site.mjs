@@ -31,3 +31,5 @@ await import('./build-course-document.mjs');
 console.log(`Site limpo pronto: ${publicFiles.join(', ')}`);
 
 await import('./build-atlas.mjs');
+
+await import('./build-unified.mjs');
